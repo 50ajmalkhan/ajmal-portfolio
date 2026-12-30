@@ -38,11 +38,11 @@ function ProjectCard({ p, onOpen, index }: { p: Project; onOpen: () => void; ind
         className="group relative w-full text-left will-change-transform"
         aria-label={`Open project details — ${p.title}`}
       >
-        <div className="relative h-full overflow-hidden rounded-2xl border border-line/60 bg-card/85 p-7 backdrop-blur transition-colors duration-300 group-hover:border-accent/60 dark:border-line-dark/60 dark:bg-card-dark/50 dark:group-hover:border-accent-dark/60">
+        <div className="neon-border relative h-full overflow-hidden rounded-2xl border border-line/60 bg-card/85 p-7 backdrop-blur transition-colors duration-300 group-hover:border-accent/60 dark:border-line-dark/60 dark:bg-card-dark/50 dark:group-hover:border-accent-dark/60">
           <motion.div
             aria-hidden
             style={{
-              background: `radial-gradient(380px circle at ${spotX.get()} ${spotY.get()}, rgba(217,119,87,0.18), transparent 60%)`,
+              background: `radial-gradient(380px circle at ${spotX.get()} ${spotY.get()}, rgba(124,92,255,0.18), transparent 60%)`,
             }}
             className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           />
@@ -52,7 +52,7 @@ function ProjectCard({ p, onOpen, index }: { p: Project; onOpen: () => void; ind
               left: spotX,
               top: spotY,
               background:
-                "radial-gradient(closest-side, rgba(217,119,87,0.35), rgba(139,92,246,0.18) 50%, transparent 80%)",
+                "radial-gradient(closest-side, rgba(124,92,255,0.35), rgba(34,211,238,0.18) 50%, transparent 80%)",
             }}
             className="pointer-events-none absolute h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full opacity-0 blur-2xl transition-opacity duration-300 group-hover:opacity-100"
           />

@@ -10,7 +10,9 @@ export const personal = {
   github: "https://github.com/50ajmalkhan",
   domain: "ajmalportfolio.com",
   resumeUrl: "/resume.pdf",
+  tagline: "I find & fix security holes in AI-built apps before hackers do.",
   rotatingRoles: [
+    "App Security Specialist",
     "Full Stack Developer",
     "AI Engineer",
     "FastAPI Architect",
@@ -18,11 +20,26 @@ export const personal = {
     "LangChain + RAG Builder",
   ],
   oneLiner:
-    "Senior Full Stack Developer with 6+ years shipping production-grade web apps and AI platforms.",
+    "Senior Full Stack & AI Engineer with 6+ years shipping production-grade web apps and AI platforms — and finding the security holes in them before hackers do.",
+  securityPitch:
+    "Built your app fast with AI? It may be leaking data without you knowing. I find the security holes, fix them in the code, and test that they stay closed.",
   bio: [
     "I'm a Senior Full Stack Developer with 6+ years of experience shipping production-grade software. I specialize in React and TypeScript on the frontend and Python (FastAPI) on the backend, with deep expertise in LLM integration, LangChain, RAG architectures, and multi-agent AI systems.",
     "Currently I lead full-stack development at WorkHub (an AI customer support platform serving 1,000+ companies) and serve as the sole engineer driving end-to-end product development at Protaigé (an AI marketing platform with multi-agent campaign generation).",
     "I love taking products from architecture to deployment — owning every layer of the stack including frontend, backend, AI orchestration, payment systems (Stripe), admin panels, and AWS infrastructure.",
+  ],
+  securityFocus: [
+    { title: "Broken access control", detail: "Users reaching data or actions that belong to someone else." },
+    { title: "Tenant data leaks", detail: "One customer's data showing up for another in multi-tenant apps." },
+    { title: "SSRF", detail: "Servers tricked into calling internal or cloud-metadata URLs." },
+    { title: "Exposed storage", detail: "Public buckets, guessable file links and leaked uploads." },
+    { title: "Unsafe AI agent tools", detail: "Agents and tools that can be steered into doing too much." },
+    { title: "Auth, keys & webhooks", detail: "Weak login flows, leaked API keys and unsigned webhooks." },
+  ],
+  securitySteps: [
+    { step: "01", title: "Find", detail: "Review the code and the running app for the holes attackers look for first." },
+    { step: "02", title: "Fix", detail: "Patch them in the code itself — access checks, tenant isolation, hardened auth." },
+    { step: "03", title: "Prove", detail: "Add tests and a security check on every pull request so they stay closed." },
   ],
   highlights: [
     { label: "Years of experience", value: "6+" },

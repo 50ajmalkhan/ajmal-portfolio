@@ -34,7 +34,7 @@ export function Contact() {
             <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
               <MagneticButton
                 href={`mailto:${personal.email}`}
-                className="shine relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-ink px-7 py-3.5 text-sm font-medium text-bg shadow-[0_10px_40px_-10px_rgba(217,119,87,0.6)] transition-shadow hover:shadow-[0_18px_50px_-10px_rgba(217,119,87,0.8)] dark:bg-ink-dark dark:text-bg-dark"
+                className="shine relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-ink px-7 py-3.5 text-sm font-medium text-bg shadow-[0_10px_40px_-10px_rgba(124,92,255,0.6)] transition-shadow hover:shadow-[0_18px_50px_-10px_rgba(124,92,255,0.8)] dark:bg-ink-dark dark:text-bg-dark"
               >
                 <Mail size={16} />
                 {personal.email}

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowDown, Download, Mail, Sparkles } from "lucide-react";
+import { ArrowDown, Download, Mail, ShieldCheck, Sparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { LetterStagger } from "@/components/animated/letter-stagger";
 import { MagneticButton } from "@/components/animated/magnetic-button";
@@ -15,7 +15,7 @@ function RotatingRole() {
   }, []);
   return (
     <span className="relative inline-flex items-baseline">
-      <span className="bg-gradient-to-r from-accent via-fuchsia-500 to-sky-400 bg-clip-text text-transparent">
+      <span className="bg-gradient-to-r from-accent via-sky-400 to-neon-cyan bg-clip-text text-transparent">
         <motion.span
           key={idx}
           initial={{ y: "100%", opacity: 0 }}
@@ -44,6 +44,11 @@ export function Hero() {
       <motion.div style={{ y, opacity }} className="absolute inset-0 -z-10" aria-hidden>
         <div className="aurora" />
       </motion.div>
+      {/* The 3D centerpiece is drawn by the fixed scene in the layout; this glow keeps the text readable over it. */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 left-0 -z-10 w-full bg-gradient-to-r from-bg via-bg/70 to-transparent dark:from-bg-dark dark:via-bg-dark/60 md:w-2/3"
+      />
 
       <div className="mx-auto flex min-h-[88vh] max-w-content flex-col justify-center px-5 pb-24 md:px-8">
         <motion.span
@@ -63,7 +68,7 @@ export function Hero() {
           <LetterStagger
             text="Ajmal Khan."
             as="span"
-            className="block bg-gradient-to-br from-ink via-ink/80 to-accent bg-clip-text text-transparent dark:from-ink-dark dark:via-ink-dark/80 dark:to-accent-dark"
+            className="block text-neon"
           />
         </h1>
 
@@ -74,6 +79,16 @@ export function Hero() {
           className="mt-6 font-display text-2xl font-medium tracking-tight md:text-3xl"
         >
           I build as a <RotatingRole />
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.78 }}
+          className="mt-5 inline-flex max-w-2xl items-center gap-2 self-start rounded-xl border border-neon-cyan/30 bg-neon-cyan/5 px-4 py-2.5 text-sm font-medium text-ink backdrop-blur dark:text-ink-dark md:text-base"
+        >
+          <ShieldCheck size={18} className="shrink-0 text-neon-cyan" />
+          {personal.tagline}
         </motion.p>
 
         <motion.p
@@ -95,7 +110,7 @@ export function Hero() {
         >
           <MagneticButton
             href="#contact"
-            className="shine relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-ink px-6 py-3 text-sm font-medium text-bg shadow-[0_10px_40px_-10px_rgba(217,119,87,0.6)] transition-shadow hover:shadow-[0_18px_50px_-10px_rgba(217,119,87,0.8)] dark:bg-ink-dark dark:text-bg-dark"
+            className="shine relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-ink px-6 py-3 text-sm font-medium text-bg shadow-[0_10px_40px_-10px_rgba(124,92,255,0.6)] transition-shadow hover:shadow-[0_18px_50px_-10px_rgba(124,92,255,0.8)] dark:bg-ink-dark dark:text-bg-dark"
           >
             <Mail size={15} />
             Get in touch

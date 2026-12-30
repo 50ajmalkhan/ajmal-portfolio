@@ -22,6 +22,9 @@ export const projects: Project[] = [
     description:
       "AI-powered marketing platform that generates complete, brand-safe campaigns from a single brief — replacing weeks of agency work with minutes of automated production. Multi-agent system where specialized agents collaborate on strategy, copywriting, and visual design.",
     contributions: [
+      "Hardened a large multi-tenant backend: row-level security, ownership checks and role-based access",
+      "Secured auth with PKCE and one-time codes, plus webhooks, API keys and AI agent tools",
+      "Introduced a security check on every pull request",
       "Architected multi-agent AI orchestration system in Python/FastAPI",
       "Built React frontend with chat-to-campaign interface",
       "Implemented Brand DNA system for brand-consistent AI outputs",
@@ -57,6 +60,7 @@ export const projects: Project[] = [
     description:
       "No-code AI chatbot platform powering customer support automation across chat, voice, and email — used by 1,000+ companies.",
     contributions: [
+      "Found and fixed security holes in the product to better protect customer data",
       "Built FastAPI backend powering AI chatbot conversations",
       "Designed RAG pipeline using Pinecone vector embeddings for accurate, context-aware responses",
       "Architected multi-agent workflows using LangChain for query routing and tool calling",

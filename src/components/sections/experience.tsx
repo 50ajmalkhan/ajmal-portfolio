@@ -27,7 +27,7 @@ export function Experience() {
           <motion.span
             aria-hidden
             style={{ height: lineHeight }}
-            className="absolute left-3 top-2 w-px bg-gradient-to-b from-accent via-fuchsia-500 to-sky-400 md:left-4"
+            className="absolute left-3 top-2 w-px bg-gradient-to-b from-accent via-sky-400 to-neon-cyan md:left-4"
           />
 
           <ul className="space-y-12">
@@ -39,10 +39,10 @@ export function Experience() {
                   whileInView={{ scale: 1, opacity: 1 }}
                   viewport={{ once: true, amount: 0.6 }}
                   transition={{ delay: 0.05 * i, duration: 0.4 }}
-                  className="absolute -left-[27px] top-2 h-3 w-3 rounded-full border-2 border-bg bg-accent shadow-[0_0_0_4px_rgba(217,119,87,0.18)] dark:border-bg-dark dark:bg-accent-dark md:-left-[33px]"
+                  className="absolute -left-[27px] top-2 h-3 w-3 rounded-full border-2 border-bg bg-accent shadow-[0_0_0_4px_rgba(124,92,255,0.18)] dark:border-bg-dark dark:bg-accent-dark md:-left-[33px]"
                 />
                 <Reveal delay={i * 0.05}>
-                  <div className="rounded-2xl border border-line/60 bg-card/80 p-6 backdrop-blur dark:border-line-dark/60 dark:bg-card-dark/40">
+                  <div className="neon-border rounded-2xl border border-line/60 bg-card/80 p-6 backdrop-blur dark:border-line-dark/60 dark:bg-card-dark/40">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h3 className="font-display text-xl font-semibold tracking-tight md:text-2xl">
                         {e.company}
@@ -57,6 +57,11 @@ export function Experience() {
                         {e.highlight}
                       </p>
                     )}
+                    {e.summary && (
+                      <p className="mt-4 text-pretty text-[15px] leading-relaxed text-muted dark:text-muted-dark">
+                        {e.summary}
+                      </p>
+                    )}
                     <ul className="mt-4 space-y-2 text-sm">
                       {e.roles.map((r) => (
                         <li key={r.title} className="flex flex-wrap items-baseline justify-between gap-2 text-muted dark:text-muted-dark">
@@ -65,6 +70,44 @@ export function Experience() {
                         </li>
                       ))}
                     </ul>
+                    {e.groups && (
+                      <div className="mt-6 grid gap-5 md:grid-cols-2">
+                        {e.groups.map((g) => (
+                          <div
+                            key={g.heading}
+                            className={
+                              g.heading === "Security"
+                                ? "rounded-xl border border-neon-cyan/30 bg-neon-cyan/5 p-4 md:col-span-2"
+                                : ""
+                            }
+                          >
+                            <h4 className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-accent dark:text-accent-dark">
+                              {g.heading}
+                            </h4>
+                            <ul className="mt-2.5 space-y-2 text-sm leading-relaxed text-muted dark:text-muted-dark">
+                              {g.items.map((it) => (
+                                <li key={it} className="flex gap-2.5">
+                                  <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-neon-cyan" />
+                                  <span>{it}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                    {e.tech && (
+                      <div className="mt-5 flex flex-wrap gap-1.5">
+                        {e.tech.map((t) => (
+                          <span
+                            key={t}
+                            className="rounded-full border border-line bg-bg/80 px-2.5 py-0.5 text-[11px] text-ink dark:border-line-dark/60 dark:bg-bg-dark/40 dark:text-ink-dark/85"
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </Reveal>
               </li>

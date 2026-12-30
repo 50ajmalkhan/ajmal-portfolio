@@ -15,16 +15,16 @@ html {
 }
 
 body {
-  background-color: #FAFAF7;
-  color: #171717;
+  background-color: #F5F6FB;
+  color: #0E1022;
   font-feature-settings: "ss01", "cv11";
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 html.dark body {
-  background-color: #0A0A0A;
-  color: #E5E5E5;
+  background-color: #05060F;
+  color: #E8EAF6;
 }
 
 @layer utilities {
@@ -49,18 +49,18 @@ html.dark body {
   position: absolute;
   inset: -20%;
   filter: blur(60px) saturate(140%);
-  opacity: 0.55;
+  opacity: 0.35;
   pointer-events: none;
   background:
-    radial-gradient(40% 35% at 20% 30%, #D97757 0%, transparent 60%),
-    radial-gradient(35% 40% at 80% 20%, #8B5CF6 0%, transparent 60%),
+    radial-gradient(40% 35% at 20% 30%, #6D4AFF 0%, transparent 60%),
+    radial-gradient(35% 40% at 80% 20%, #22D3EE 0%, transparent 60%),
     radial-gradient(45% 40% at 70% 80%, #3B82F6 0%, transparent 60%),
-    radial-gradient(30% 30% at 30% 75%, #14B8A6 0%, transparent 60%);
+    radial-gradient(30% 30% at 30% 75%, #F472B6 0%, transparent 60%);
   animation: aurora 18s ease-in-out infinite;
 }
 
 html.dark .aurora {
-  opacity: 0.45;
+  opacity: 0.3;
 }
 
 @keyframes aurora {
@@ -120,7 +120,38 @@ html.dark .shine::after {
   html { scroll-behavior: auto; }
 }
 
+/* Neon gradient text used for highlights */
+.text-neon {
+  background: linear-gradient(100deg, #8B7CFF 0%, #22D3EE 50%, #F472B6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Glowing gradient border for cards (uses a masked pseudo-element) */
+.neon-border {
+  position: relative;
+}
+.neon-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(139,124,255,0.65), rgba(34,211,238,0.35) 45%, rgba(244,114,182,0.55));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+.neon-border:hover::before,
+.neon-border:focus-visible::before {
+  opacity: 1;
+}
+
 ::selection {
-  background-color: #D97757;
+  background-color: #6D4AFF;
   color: #FFFFFF;
 }

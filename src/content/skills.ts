@@ -5,6 +5,18 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
+    title: "Security",
+    items: [
+      "Application Security",
+      "API Security",
+      "Secure Code Review",
+      "Row-Level Security",
+      "OAuth / PKCE",
+      "Role-Based Access",
+      "Tenant Isolation",
+    ],
+  },
+  {
     title: "Frontend",
     items: [
       "React",
@@ -23,6 +35,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "Python",
       "FastAPI",
+      "Node.js",
       "REST APIs",
       "WebSockets",
       "Async/Await",

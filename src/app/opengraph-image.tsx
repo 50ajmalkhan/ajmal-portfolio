@@ -18,8 +18,8 @@ export default function OG() {
           justifyContent: "space-between",
           padding: "80px",
           background:
-            "radial-gradient(circle at 20% 20%, #D97757 0%, transparent 45%), radial-gradient(circle at 85% 30%, #8B5CF6 0%, transparent 45%), radial-gradient(circle at 70% 90%, #3B82F6 0%, transparent 45%), #0A0A0A",
-          color: "#FAFAF7",
+            "radial-gradient(circle at 20% 20%, #6D4AFF 0%, transparent 45%), radial-gradient(circle at 85% 30%, #22D3EE 0%, transparent 45%), radial-gradient(circle at 70% 90%, #3B82F6 0%, transparent 45%), #05060F",
+          color: "#F5F6FB",
           fontFamily: "sans-serif",
         }}
       >
@@ -29,7 +29,7 @@ export default function OG() {
               width: 44,
               height: 44,
               borderRadius: 10,
-              background: "linear-gradient(135deg, #D97757, #8B5CF6)",
+              background: "linear-gradient(135deg, #6D4AFF, #22D3EE)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
