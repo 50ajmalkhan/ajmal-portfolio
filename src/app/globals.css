@@ -15,8 +15,8 @@ html {
 }
 
 body {
-  background-color: #F5F6FB;
-  color: #0E1022;
+  background-color: #030508;
+  color: #E6FBFF;
   font-feature-settings: "ss01", "cv11";
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -122,7 +122,7 @@ html.dark .shine::after {
 
 /* Neon gradient text used for highlights */
 .text-neon {
-  background: linear-gradient(100deg, #8B7CFF 0%, #22D3EE 50%, #F472B6 100%);
+  background: linear-gradient(100deg, #00E5FF 0%, #7CFFB2 55%, #8B7CFF 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -151,7 +151,20 @@ html.dark .shine::after {
   opacity: 1;
 }
 
+/* The hero name is drawn in WebGL; show the text heading only when WebGL is not available. */
+.hero-name-fallback {
+  margin-bottom: 2rem;
+}
+html.webgl .hero-name-fallback {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 ::selection {
-  background-color: #6D4AFF;
-  color: #FFFFFF;
+  background-color: #00E5FF;
+  color: #031016;
 }

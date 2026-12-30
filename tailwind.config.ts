@@ -7,32 +7,33 @@ const config: Config = {
     extend: {
       colors: {
         bg: {
-          DEFAULT: "#F5F6FB",
-          dark: "#05060F",
+          DEFAULT: "#030508",
+          dark: "#030508",
         },
         ink: {
-          DEFAULT: "#0E1022",
-          dark: "#E8EAF6",
+          DEFAULT: "#E6FBFF",
+          dark: "#E6FBFF",
         },
         accent: {
-          DEFAULT: "#6D4AFF",
-          dark: "#9D8CFF",
+          DEFAULT: "#00E5FF",
+          dark: "#00E5FF",
         },
         muted: {
-          DEFAULT: "#4A4F66",
-          dark: "#9AA0B8",
+          DEFAULT: "#8AA4B0",
+          dark: "#8AA4B0",
         },
         line: {
-          DEFAULT: "#DCDFEA",
-          dark: "#1C2035",
+          DEFAULT: "#12303B",
+          dark: "#12303B",
         },
         card: {
-          DEFAULT: "#FFFFFF",
-          dark: "#0C0E1C",
+          DEFAULT: "#07111A",
+          dark: "#07111A",
         },
         neon: {
-          cyan: "#22D3EE",
-          pink: "#F472B6",
+          cyan: "#00E5FF",
+          mint: "#7CFFB2",
+          pink: "#FF3D71",
           violet: "#8B7CFF",
         },
       },

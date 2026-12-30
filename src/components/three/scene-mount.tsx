@@ -2,9 +2,9 @@
 
 import dynamic from "next/dynamic";
 
-// Three.js runs only in the browser; the page renders fully without it.
-const SceneBackground = dynamic(() => import("./scene-background"), { ssr: false });
+// The 3D world runs only in the browser; every section still renders without it.
+const World = dynamic(() => import("./world/world"), { ssr: false });
 
 export function SceneMount() {
-  return <SceneBackground />;
+  return <World />;
 }
