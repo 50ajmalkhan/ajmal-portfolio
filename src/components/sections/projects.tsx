@@ -4,7 +4,7 @@ import { AnimatePresence, motion, useMotionValue, useSpring, useTransform } from
 import { ArrowUpRight, ExternalLink, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Reveal } from "@/components/animated/reveal";
-import { SectionHeading } from "@/components/animated/section-heading";
+import { StationHeading } from "@/components/terminal";
 import { projects, type Project } from "@/content/projects";
 
 function ProjectCard({ p, onOpen, index }: { p: Project; onOpen: () => void; index: number }) {
@@ -38,11 +38,11 @@ function ProjectCard({ p, onOpen, index }: { p: Project; onOpen: () => void; ind
         className="group relative w-full text-left will-change-transform"
         aria-label={`Open project details — ${p.title}`}
       >
-        <div className="neon-border relative h-full overflow-hidden rounded-2xl border border-line/60 bg-card/85 p-7 backdrop-blur transition-colors duration-300 group-hover:border-accent/60 dark:border-line-dark/60 dark:bg-card-dark/50 dark:group-hover:border-accent-dark/60">
+        <div className="neon-border relative h-full overflow-hidden rounded-2xl border border-line/60 bg-[#050B12]/80 p-7 backdrop-blur-md transition-colors duration-300 group-hover:border-accent/60 dark:border-line-dark/60 dark:bg-card-dark/50 dark:group-hover:border-accent-dark/60">
           <motion.div
             aria-hidden
             style={{
-              background: `radial-gradient(380px circle at ${spotX.get()} ${spotY.get()}, rgba(124,92,255,0.18), transparent 60%)`,
+              background: `radial-gradient(380px circle at ${spotX.get()} ${spotY.get()}, rgba(0,229,255,0.16), transparent 60%)`,
             }}
             className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           />
@@ -52,7 +52,7 @@ function ProjectCard({ p, onOpen, index }: { p: Project; onOpen: () => void; ind
               left: spotX,
               top: spotY,
               background:
-                "radial-gradient(closest-side, rgba(124,92,255,0.35), rgba(34,211,238,0.18) 50%, transparent 80%)",
+                "radial-gradient(closest-side, rgba(0,229,255,0.3), rgba(255,61,113,0.15) 50%, transparent 80%)",
             }}
             className="pointer-events-none absolute h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full opacity-0 blur-2xl transition-opacity duration-300 group-hover:opacity-100"
           />
@@ -194,13 +194,16 @@ export function Projects() {
   const [active, setActive] = useState<Project | null>(null);
 
   return (
-    <section id="projects" className="relative scroll-mt-20 py-24 md:py-32">
+    <section id="projects" className="relative scroll-mt-20 pb-24 pt-[68vh] md:pb-32">
       <div className="mx-auto max-w-content px-5 md:px-8">
-        <SectionHeading
-          eyebrow="Featured work"
-          title="Production systems I designed, built, and shipped."
-          subtitle="Click any card for the full case — what I built, the stack, and why it mattered."
-        />
+        <div className="mx-auto max-w-2xl text-center">
+          <StationHeading
+            index="04"
+            label="Featured work"
+            title="Production systems I designed, built, and shipped."
+            sub="Click any card for the full case — what I built, the stack, and why it mattered."
+          />
+        </div>
 
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {projects.map((p, i) => (

@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 import { Download, Menu, X } from "lucide-react";
-import { ThemeToggle } from "./theme-toggle";
 import { personal } from "@/content/personal";
 
 const links = [
@@ -45,7 +44,7 @@ export function Nav() {
           href="#top"
           className="group relative flex items-center gap-2 font-display text-base font-semibold tracking-tight"
         >
-          <span className="relative inline-flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-br from-accent to-neon-cyan text-white shadow-[0_0_24px_rgba(124,92,255,0.45)]">
+          <span className="relative inline-flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-br from-neon-cyan to-neon-mint text-[#031016] shadow-[0_0_24px_rgba(0,229,255,0.45)]">
             <span className="text-[11px] font-bold">AK</span>
           </span>
           <span className="hidden sm:block">{personal.name}</span>
@@ -74,7 +73,6 @@ export function Nav() {
             <Download size={14} />
             CV
           </a>
-          <ThemeToggle />
           <button
             type="button"
             aria-label="Toggle menu"
