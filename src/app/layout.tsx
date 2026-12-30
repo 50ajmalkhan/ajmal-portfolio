@@ -6,6 +6,7 @@ import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
 import { ScrollProgress } from "@/components/scroll-progress";
 import { CursorSpotlight } from "@/components/cursor-spotlight";
+import { SceneMount } from "@/components/three/scene-mount";
 import { personal } from "@/content/personal";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -65,8 +66,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FAFAF7" },
-    { media: "(prefers-color-scheme: dark)", color: "#0A0A0A" },
+    { media: "(prefers-color-scheme: light)", color: "#F5F6FB" },
+    { media: "(prefers-color-scheme: dark)", color: "#05060F" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -93,6 +94,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     >
       <body className="font-sans antialiased">
         <ThemeProvider>
+          <SceneMount />
           <ScrollProgress />
           <CursorSpotlight />
           <a

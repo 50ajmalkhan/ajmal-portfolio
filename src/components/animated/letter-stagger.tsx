@@ -25,7 +25,7 @@ export function LetterStagger({
 }: {
   text: string;
   className?: string;
-  as?: keyof React.JSX.IntrinsicElements;
+  as?: "span" | "div" | "p" | "h1" | "h2" | "h3";
 }) {
   const words = text.split(" ");
   return (

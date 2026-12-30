@@ -47,7 +47,7 @@ export function CursorSpotlight() {
       className="pointer-events-none fixed left-0 top-0 z-[1] h-[480px] w-[480px] rounded-full opacity-60 mix-blend-screen blur-3xl"
       style={{
         background:
-          "radial-gradient(circle, rgba(217,119,87,0.32) 0%, rgba(139,92,246,0.18) 40%, transparent 70%)",
+          "radial-gradient(circle, rgba(124,92,255,0.32) 0%, rgba(34,211,238,0.18) 40%, transparent 70%)",
       }}
     />
   );

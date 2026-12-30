@@ -14,7 +14,7 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #D97757, #8B5CF6)",
+          background: "linear-gradient(135deg, #6D4AFF, #22D3EE)",
           color: "white",
           fontFamily: "sans-serif",
           fontWeight: 700,

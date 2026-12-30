@@ -8,6 +8,7 @@ import { personal } from "@/content/personal";
 
 const links = [
   { href: "#about", label: "About" },
+  { href: "#security", label: "Security" },
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
@@ -44,10 +45,10 @@ export function Nav() {
           href="#top"
           className="group relative flex items-center gap-2 font-display text-base font-semibold tracking-tight"
         >
-          <span className="relative inline-flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-br from-accent to-fuchsia-500 text-white shadow-[0_0_24px_rgba(217,119,87,0.45)]">
+          <span className="relative inline-flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-br from-accent to-neon-cyan text-white shadow-[0_0_24px_rgba(124,92,255,0.45)]">
             <span className="text-[11px] font-bold">AK</span>
           </span>
-          <span className="hidden sm:block">{personal.firstName}</span>
+          <span className="hidden sm:block">{personal.name}</span>
         </a>
 
         <ul className="hidden items-center gap-1 md:flex">
