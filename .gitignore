@@ -7,3 +7,5 @@ build
 *.log
 .vercel
 next-env.d.ts
+.env*
+tsconfig.tsbuildinfo
